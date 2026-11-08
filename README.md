@@ -94,7 +94,10 @@ These read as claims on the site and should match what the machines actually do:
 - "Print time" spec: around **6 minutes** for a full 30-piece nail set
 - The machine prints onto artificial nail tips only (client, 6 November 2026). No fingers in
   the machine and no nail prep. Keep it that way in any new copy.
-- Aftercare on `nails.html` is general press-on advice, not from the client. Confirm it with him.
+- The "How to apply" section on `nails.html` (#apply) is the client's own text and guide image
+  (`assets/nails/how-to-apply-nail-tips.jpg`), sent 6 November 2026.
+- Designs: the client sells 7 nail sets and is not sure how many designs the machine has, so the
+  site gives no design count. The "Design ideas" cards are examples, not a machine menu.
 - Nothing on the site quotes a price. Add one if wanted — the facts strip is the natural spot.
 
 ## Custom domain

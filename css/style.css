@@ -851,6 +851,38 @@ ul,ol{margin:0;padding:0;list-style:none;}
 .notice p{font-size:.9375rem;color:var(--muted-on-dark);}
 .section--light .notice p{color:var(--muted-on-light);}
 
+/* ----------------------------------------------------------- how to apply -- */
+
+.split--apply{align-items:start;grid-template-columns:minmax(0,6fr) minmax(0,5fr);}
+.method{
+  margin-top:2.25rem;padding:1.85rem 1.85rem 1.6rem;
+  background:#fff;border:1px solid rgba(179,112,92,.24);
+}
+.method__head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 1rem;margin-bottom:.8rem;}
+.method h3{font-size:1.45rem;color:var(--rose-shadow);}
+.method__lasts{
+  font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;
+  color:var(--rose-shadow);border:1px solid rgba(179,112,92,.4);padding:.35rem .7rem;
+}
+.method p,.method li{font-size:.9375rem;color:var(--muted-on-light);}
+.method h4{
+  margin:1.25rem 0 .6rem;
+  font-size:.6875rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--rose-shadow);
+}
+.method__steps{counter-reset:ms;display:grid;gap:.6rem;}
+.method__steps li{counter-increment:ms;display:grid;grid-template-columns:1.7rem 1fr;}
+.method__steps li::before{content:counter(ms);color:var(--rose);font-weight:500;}
+.method__warn{margin-top:1.1rem;padding:.85rem 1rem;border-left:3px solid var(--rose);background:rgba(179,112,92,.07);}
+.method__warn b{color:var(--rose-shadow);font-weight:600;}
+.apply-guide{position:sticky;top:6.5rem;margin:0;}
+.apply-guide img{display:block;width:100%;height:auto;border:1px solid rgba(179,112,92,.3);box-shadow:0 24px 60px rgba(103,59,54,.18);}
+.apply-guide figcaption{margin-top:.85rem;font-size:.75rem;letter-spacing:.06em;color:var(--muted-on-light);text-align:center;}
+@media (max-width:900px){
+  .split--apply{grid-template-columns:1fr;}
+  .apply-guide{position:static;max-width:34rem;margin-inline:auto;}
+}
+@media (max-width:480px){.method{padding:1.4rem 1.2rem;}}
+
 /* ------------------------------------------------------------------- CTA -- */
 
 .cta{
